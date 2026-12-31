@@ -2,7 +2,7 @@
   "expo": {
     "name": "LeitnerGoMedi",
     "slug": "leitnergomedi",
-    "version": "0.1.1",
+    "version": "0.1.2",
     "orientation": "portrait",
     "icon": "./assets/images/icon.png",
     "scheme": "leitnergomedi",
@@ -10,7 +10,7 @@
     "ios": { "supportsTablet": true },
     "android": {
       "package": "com.maciekr107.leitnergomedi",
-      "versionCode": 2,
+      "versionCode": 3,
       "adaptiveIcon": {
         "backgroundColor": "#B6D7CE",
         "foregroundImage": "./assets/images/android-icon-foreground.png"
