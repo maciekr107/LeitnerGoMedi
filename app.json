@@ -1,0 +1,75 @@
+{
+  "expo": {
+    "name": "LeitnerGoMedi",
+    "slug": "leitnergomedi",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "icon": "./assets/images/icon.png",
+    "scheme": "leitnergomedi",
+    "userInterfaceStyle": "automatic",
+    "ios": { "supportsTablet": true },
+    "android": {
+      "package": "com.maciekr107.leitnergomedi",
+      "versionCode": 1,
+      "adaptiveIcon": {
+        "backgroundColor": "#CFE5F3",
+        "foregroundImage": "./assets/images/android-icon-foreground.png"
+      }
+    },
+    "web": { "output": "single", "favicon": "./assets/images/favicon.png" },
+    "plugins": [
+      ["expo-router", { "root": "./src/app" }],
+      [
+        "expo-splash-screen",
+        {
+          "backgroundColor": "#CFE5F3",
+          "image": "./assets/images/splash-icon.png",
+          "imageWidth": 220,
+          "dark": { "backgroundColor": "#10283A" }
+        }
+      ],
+      "expo-sqlite",
+      "expo-font",
+      "expo-sharing",
+      "expo-web-browser",
+      [
+        "react-native-android-widget",
+        {
+          "fonts": [
+            "./node_modules/@expo-google-fonts/gabarito/500Medium/Gabarito_500Medium.ttf",
+            "./node_modules/@expo-google-fonts/gabarito/600SemiBold/Gabarito_600SemiBold.ttf",
+            "./node_modules/@expo-google-fonts/gabarito/700Bold/Gabarito_700Bold.ttf"
+          ],
+          "widgets": [
+            {
+              "name": "Fiszka",
+              "label": "Wystająca fiszka",
+              "description": "Ułóż angielskie słowo z liter bez otwierania aplikacji.",
+              "minWidth": "250dp",
+              "minHeight": "180dp",
+              "targetCellWidth": 4,
+              "targetCellHeight": 3,
+              "resizeMode": "horizontal|vertical",
+              "previewImage": "./assets/widget/podglad-fiszka.png",
+              "updatePeriodMillis": 1800000
+            },
+            {
+              "name": "Pudelko",
+              "label": "Żywe pudełko",
+              "description": "Ile fiszek czeka na dziś i szybkie wejście w naukę.",
+              "minWidth": "120dp",
+              "minHeight": "120dp",
+              "targetCellWidth": 2,
+              "targetCellHeight": 2,
+              "resizeMode": "horizontal|vertical",
+              "previewImage": "./assets/widget/podglad-pudelko.png",
+              "updatePeriodMillis": 1800000
+            }
+          ]
+        }
+      ],
+      ["expo-notifications", { "color": "#0A5AA8", "enableRemoteNotifications": false }]
+    ],
+    "experiments": { "typedRoutes": true, "reactCompiler": true }
+  }
+}

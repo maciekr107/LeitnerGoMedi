@@ -1,0 +1,880 @@
+# Poprawki poziomu eksperckiego. Wiersze:
+#   hasło = tłumaczenie / tłumaczenie   nadpisuje tłumaczenia
+#   -hasło                              usuwa hasło
+#   stary zapis > nowy zapis            zmienia angielski zapis hasła
+# --- anatomia
+finger joint = staw palca
+trigger point = punkt spustowy
+skeletal muscle = mięsień szkieletowy
+orbit = oczodół
+extremity = kończyna
+anterior pituitary gland = przedni płat przysadki
+occipital bone = kość potyliczna
+pleural cavity = jama opłucnej
+dander = łupież (zwierzęcy) / naskórek zwierzęcy
+cerebrum = mózgowie / kresomózgowie
+pelvic floor = dno miednicy / przepona miednicy
+dendrite = dendryt
+malleus = młoteczek
+endosome = endosom
+thorax = klatka piersiowa
+omentum = sieć (otrzewnej)
+oropharynx = gardło środkowe / część ustna gardła
+perineum = krocze
+neuroglia = glej / komórki glejowe
+habenula = uzdeczka
+testis = jądro
+-trichome
+-wool
+-chloroplast
+-thylakoid
+-plastid
+-cloaca
+-vacuole
+# --- zakażenia i nowotwory
+candidiasis = kandydoza / drożdżyca
+poliomyelitis = choroba Heinego-Medina / polio
+pulmonary tuberculosis = gruźlica płuc
+distemper = nosówka
+carbuncle = karbunkuł / czyrak gromadny
+leptospirosis = leptospiroza
+bovine spongiform encephalopathy = gąbczasta encefalopatia bydła / choroba szalonych krów
+suppuration = ropienie
+chancroid = wrzód miękki
+oral candidiasis = pleśniawki / kandydoza jamy ustnej
+miliary tuberculosis = gruźlica prosówkowa
+-chalazion
+# --- choroby
+systemic lupus erythematosus = toczeń rumieniowaty układowy
+gastroesophageal reflux = refluks żołądkowo-przełykowy
+night terror = lęk nocny
+missed abortion = poronienie zatrzymane / poronienie chybione
+sleep paralysis = paraliż senny / porażenie przysenne
+white coat hypertension = nadciśnienie białego fartucha
+motor neuron disease = choroba neuronu ruchowego
+air embolism = zator powietrzny
+Donohue syndrome = zespół Donohue
+myopia = krótkowzroczność
+allergic rhinitis = alergiczny nieżyt nosa / katar sienny
+periodontitis = zapalenie przyzębia
+priapism = priapizm
+achondroplasia = achondroplazja
+ankyloglossia = ankyloglosja / krótkie wędzidełko języka
+arachnoiditis = zapalenie pajęczynówki
+blepharoptosis = opadanie powieki / ptoza
+genu valgum = kolano koślawe / koślawość kolan
+neurodermatitis = neurodermit / świerzbiączka ograniczona
+premature birth = poród przedwczesny / wcześniactwo
+spondylolisthesis = kręgozmyk
+flatfoot = płaskostopie
+developmental disability = zaburzenie rozwoju / niepełnosprawność rozwojowa
+overnutrition = przekarmienie / nadmierne odżywienie
+-aspermia
+# --- objawy i urazy
+pulmonary emphysema = rozedma płuc
+contusion = stłuczenie / kontuzja
+syncope = omdlenie
+labor pain = ból porodowy / bóle porodowe
+sclerosis = stwardnienie
+infarction = zawał
+frailty = zespół kruchości / kruchość
+atrophy = zanik / atrofia
+paresis = niedowład
+epistaxis = krwawienie z nosa
+rhinorrhea = wyciek z nosa / katar
+pica = spaczone łaknienie / pica
+dysmenorrhea = bolesne miesiączkowanie
+dyscalculia = dyskalkulia
+torticollis = kręcz szyi / kręcz
+purpura = plamica
+ecchymosis = wybroczyna / siniec
+cadaver = zwłoki
+photophobia = światłowstręt
+-Alice in Wonderland syndrome
+-thinness
+tetany = tężyczka
+# --- psychiatria
+major depressive disorder = duże zaburzenie depresyjne / depresja
+Gestalt therapy = terapia Gestalt / psychoterapia Gestalt
+antisocial personality disorder = osobowość dyssocjalna / antyspołeczne zaburzenie osobowości
+electroshock = elektrowstrząs
+somatoform disorder = zaburzenie somatoformiczne / zaburzenie pod postacią somatyczną
+voyeurism = podglądactwo / wojeryzm
+sociobiology = socjobiologia
+suggestion = sugestia
+-association
+-social science
+-anthropology
+-sociology
+-parapsychology
+# --- badania i zabiegi
+adenoidectomy = usunięcie trzeciego migdałka / adenotomia
+breath test = test oddechowy
+female circumcision = obrzezanie kobiet
+dissection = preparowanie / sekcja
+inlay = wkład koronowy
+cautery = kauter / przyżeganie
+pessary = pessar / krążek dopochwowy
+salpingectomy = usunięcie jajowodu / salpingektomia
+bloodletting = upuszczanie krwi / upust krwi
+adiposity = otłuszczenie
+tracheotomy = tracheotomia
+traditional medicine = medycyna tradycyjna / medycyna ludowa
+phlebotomy = upust krwi / flebotomia
+moxibustion = moksoterapia / moksybucja
+suction = odsysanie / ssanie
+analgesia = zniesienie bólu / analgezja
+-can
+-magic
+-witchcraft
+-shamanism
+-meridian
+-truss
+-radiesthesia
+-photography
+-photogrammetry
+-connectome
+-motion capture
+-steam bath
+-anthroposophy
+-nomogram
+-facial expression
+-rejuvenation
+-physical examination
+# --- leki
+micronutrient = mikroskładnik odżywczy / mikroelement
+saline solution = roztwór soli fizjologicznej
+general anesthetic = środek do znieczulenia ogólnego
+cathartic = środek przeczyszczający
+botulinum toxin = toksyna botulinowa / jad kiełbasiany
+antimalarial = lek przeciwmalaryczny
+anthelmintic = lek przeciwrobaczy
+aerosol = aerozol
+adipokine = adipokina
+coagulant = koagulant / środek krzepnięcia
+-nostrum
+-designer drug
+-silica gel
+-luciferase
+# --- fizjologia
+speech = mowa
+voice = głos
+growth = wzrost / wzrastanie
+movement = ruch
+sensation = czucie / wrażenie
+night vision = widzenie nocne / widzenie w ciemności
+hibernation = hibernacja / sen zimowy
+torpor = odrętwienie / torpor
+wakefulness = czuwanie
+exhalation = wydech
+respiration = oddychanie
+systole = skurcz serca / skurcz
+diastole = rozkurcz serca / rozkurcz
+arousal = wzbudzenie / pobudzenie
+pronation = pronacja / nawracanie
+supination = supinacja / odwracanie
+consanguinity = pokrewieństwo
+vasoconstriction = zwężenie naczyń / wazokonstrykcja
+vasodilation = rozszerzenie naczyń / wazodylatacja
+pulmonary circulation = krążenie płucne
+running = bieganie / bieg
+-glare
+-breeding
+-larva
+-nymph
+-pupa
+-periodicity
+-periodization
+-etiolation
+-isochore
+-phototropism
+-phototaxis
+-molting
+-diapause
+-tropism
+-ecotype
+-bystander effect
+-voice recognition
+-founder effect
+-sexual selection
+# --- opieka
+medical school = uczelnia medyczna / akademia medyczna
+teaching hospital = szpital kliniczny / klinika
+health resort = uzdrowisko
+health service = służba zdrowia / opieka zdrowotna
+registry = rejestr
+bias = błąd systematyczny / stronniczość
+cohort study = badanie kohortowe
+contact tracing = ustalanie kontaktów / śledzenie kontaktów
+nutritionist = dietetyk / specjalista do spraw żywienia
+otolaryngology = otorynolaryngologia / laryngologia
+maternity hospital = szpital położniczy
+anesthetist = anestezjolog / anestetysta
+parity = liczba porodów
+midwifery = położnictwo
+pharmacovigilance = nadzór nad bezpieczeństwem leków / farmakowigilancja
+incineration = spalanie (odpadów)
+sanitation = warunki sanitarne / asenizacja
+pest control = zwalczanie szkodników
+undertreatment = niedostateczne leczenie
+-housing
+-garbage
+-recycling
+-Apache
+-call center
+-hotline
+-narration
+-leper colony
+-barber surgeon
+-brain drain
+-light pollution
+-acid rain
+-nuclear family
+-extended family
+-uncertainty
+-Markov chain
+-specialization
+-water softening
+-stochastic process
+-signal-to-noise ratio
+-waste product
+-population density
+-census
+-causality
+# --- nazwy z Wikidata: zapis angielski (stara nazwa > nowa nazwa)
+Greg pouch > rectouterine pouch
+Human artificial chromosome > human artificial chromosome
+Insula > insula
+HAM > tropical spastic paraparesis
+Sporotrichosis > sporotrichosis
+Erythema induratum > erythema induratum
+Neurothekeoma > neurothekeoma
+Urachal cyst > urachal cyst
+Wandering spleen > wandering spleen
+Latent autoimmune diabetes > latent autoimmune diabetes
+Morgellons > Morgellons disease
+Anetoderma > anetoderma
+Aortoiliac occlusive disease > aortoiliac occlusive disease
+Glossoptosis > glossoptosis
+Livedoid vasculitis > livedoid vasculitis
+Platybasia > platybasia
+Pruritus vulvae > pruritus vulvae
+Sinus pericranii > sinus pericranii
+sideroblastic anaemia P > sideroblastic anemia
+Lennox-Gastaut sindrome > Lennox-Gastaut syndrome
+tolosa-hunt syndrome > Tolosa-Hunt syndrome
+seborrhoeic dermatitis > seborrheic dermatitis
+granulosa cell tumour > granulosa cell tumor
+hyperaemia > hyperemia
+hypocalcaemia > hypocalcemia
+aqueous humour > aqueous humor
+vitreous humour > vitreous humor
+cerebrospinal fluid rhinorrhoea > cerebrospinal fluid rhinorrhea
+vaginal birth after caesarean > vaginal birth after cesarean
+Acrodynia > acrodynia
+Commotio cordis > commotio cordis
+Esophageal speech > esophageal speech
+Noninvasive prenatal testing > noninvasive prenatal testing
+sterilisation > sterilization procedure
+tracheal intubation g > tracheal intubation
+Intracytoplasmic sperm injection > intracytoplasmic sperm injection
+Amniotomy > amniotomy
+Cardiomyoplasty > cardiomyoplasty
+Integrase inhibitor > integrase inhibitor
+Antithyroid agent > antithyroid agent
+cytoreduction surgical procedures > cytoreductive surgery
+polyendocrine metabolic ovarian syndrome > Stein-Leventhal syndrome
+benign paroxysmal positional nystagmus > benign paroxysmal positional vertigo
+trichothiodystrophy syndromes > trichothiodystrophy
+# --- anatomia z Wikidata
+cervical vertebra = kręg szyjny
+atlas = kręg szczytowy / dźwigacz
+rectouterine pouch = zagłębienie odbytniczo-maciczne / zatoka Douglasa
+cervical rib = żebro szyjne
+human artificial chromosome = ludzki sztuczny chromosom
+red nucleus = jądro czerwienne
+pulmonary vein = żyła płucna
+renal vein = żyła nerkowa
+renal artery = tętnica nerkowa
+umbilical artery = tętnica pępkowa / tętnica pępowinowa
+common hepatic artery = tętnica wątrobowa wspólna
+goblet cell = komórka kubkowa
+parietal cell = komórka okładzinowa
+circulatory system = układ krążenia / układ krwionośny
+brown adipose tissue = brunatna tkanka tłuszczowa
+electrical synapse = synapsa elektryczna
+thoracic vertebra = kręg piersiowy
+thymus = grasica
+Renshaw cells = komórki Renshawa
+vestibular duct = schody przedsionka
+metatarsal bones = kości śródstopia
+metacarpal bones = kości śródręcza
+prolactin cell = komórka laktotropowa / laktotrof
+palmar plate = płytka dłoniowa
+photoreceptor cell = fotoreceptor / komórka fotoreceptorowa
+intercostal muscle = mięsień międzyżebrowy
+corneal endothelium = śródbłonek rogówki
+papillary muscles = mięśnie brodawkowate
+macula of retina = plamka żółta
+ciliary arteries = tętnice rzęskowe
+granulosa cell = komórka ziarnista
+muscle of mastication = mięsień żucia
+sesamoid bone = trzeszczka
+Leydig cell = komórka Leydiga
+patellar tendon = więzadło rzepki
+quadriceps femoris muscle = mięsień czworogłowy uda
+fornix of the brain = sklepienie mózgu
+suprachiasmatic nucleus = jądro nadskrzyżowaniowe
+extraocular muscle = mięsień zewnątrzgałkowy
+ampulla of Vater = bańka wątrobowo-trzustkowa / bańka Vatera
+subthalamic nucleus = jądro niskowzgórzowe
+pulmonary alveolus = pęcherzyk płucny
+cerebellar vermis = robak móżdżku
+Paneth cell = komórka Panetha
+Nissl body = ciałko Nissla / tigroid
+olivary body = oliwka (rdzenia przedłużonego)
+neurofibrillary tangle = splątek neurofibrylarny
+endolymphatic duct = przewód śródchłonki
+spinothalamic tract = droga rdzeniowo-wzgórzowa
+pericyte = perycyt
+Bruch's membrane = błona Brucha
+Bartholin's gland = gruczoł Bartholina
+Descemet's membrane = błona Descemeta / blaszka graniczna tylna rogówki
+Bowman's capsule = torebka Bowmana / torebka kłębuszka
+auditory ossicle = kosteczka słuchowa
+circumventricular organ = narząd okołokomorowy
+parapharyngeal space = przestrzeń przygardłowa
+myofibril = miofibryla
+polytene chromosome = chromosom politeniczny
+seminal vesicula = pęcherzyk nasienny
+subendocardial branches = włókna Purkiniego
+germ cell = komórka rozrodcza / komórka zarodkowa
+basement membrane = błona podstawna
+articular fibrocartilage = chrząstka włóknista
+hyaline cartilage = chrząstka szklista
+elastic cartilage = chrząstka sprężysta
+trophozoites = trofozoity
+von Ebner's gland = gruczoł Ebnera
+cerebral crus = odnoga mózgu
+tarsal bones = kości stępu
+-bursa of Fabricius
+# --- zakażenia z Wikidata
+avian influenza = ptasia grypa
+post-polio syndrome = zespół post-polio / zespół poporażenny
+herpes simplex = opryszczka
+Bell's palsy = porażenie Bella
+tinea pedis = grzybica stóp
+hidradenitis suppurativa = ropne zapalenie apokrynowych gruczołów potowych / ropnie mnogie pach
+focal infection theory = teoria zakażenia ogniskowego
+tropical spastic paraparesis = tropikalna parapareza spastyczna
+viral hepatitis = wirusowe zapalenie wątroby
+reactive arthritis = reaktywne zapalenie stawów
+latent tuberculosis = gruźlica utajona / utajone zakażenie prątkiem gruźlicy
+gas gangrene = zgorzel gazowa
+pneumocystis pneumonia = pneumocystozowe zapalenie płuc / pneumocystoza
+onchocerciasis = onchocerkoza / ślepota rzeczna
+transmissible spongiform encephalopathy = pasażowalna encefalopatia gąbczasta
+neurocysticercosis = wągrzyca układu nerwowego
+bacillary angiomatosis = angiomatoza bakteryjna
+epidermodysplasia verruciformis = dysplazja naskórka brodawkowata
+cecitis = zapalenie kątnicy
+phlebotomus fever = gorączka papataci
+gnathomiasis = gnatostomoza
+-covering sickness
+-virulent Newcastle disease
+-lumpy skin disease
+-equine infectious anemia
+-feline infectious peritonitis
+-swine vesicular disease
+-scrapie
+-Borna disease
+-myxomatosis
+-Marek's disease
+-paratuberculosis
+-louping ill
+-pseudorabies
+-bluetongue
+-rinderpest
+-chronic wasting disease
+-contagious pustular dermatitis
+# --- nowotwory z Wikidata
+acute myeloid leukemia = ostra białaczka szpikowa
+bone neoplasm = nowotwór kości
+kidney neoplasm = nowotwór nerki
+ovarian neoplasm = nowotwór jajnika
+salivary gland neoplasm = nowotwór ślinianki / nowotwór gruczołu ślinowego
+neuroblastoma = nerwiak zarodkowy / neuroblastoma
+nephroblastoma = guz Wilmsa / nerczak płodowy
+Kaposi's sarcoma = mięsak Kaposiego
+vestibular schwannoma = nerwiak nerwu słuchowego / nerwiak przedsionkowy
+Carney complex = zespół Carneya
+Mongolian spot = plama mongolska
+Merkel cell carcinoma = rak z komórek Merkla
+non-Hodgkin lymphoma = chłoniak nieziarniczy
+gastrointestinal stromal tumor = guz podścieliskowy przewodu pokarmowego
+neuroendocrine tumor = guz neuroendokrynny
+Barrett's esophagus = przełyk Barretta
+pre-malignant neoplasm = stan przedrakowy
+sex cord-gonadal stromal tumor = guz ze sznurów płciowych i podścieliska
+cavernous hemangioma = naczyniak jamisty
+Birt-Hogg-Dube syndrome = zespół Birta-Hogga-Dubégo
+insulinoma = insulinoma / wyspiak
+hepatoblastoma = wątrobiak zarodkowy / hepatoblastoma
+multiple hamartoma syndrome = zespół Cowden
+juvenile myelomonocytic leukemia = młodzieńcza białaczka mielomonocytowa
+paraneoplastic neurologic syndrome = neurologiczny zespół paranowotworowy
+meningeal carcinomatosis = rakowatość opon mózgowo-rdzeniowych
+choledochal cyst = torbiel dróg żółciowych
+neurilemmoma = nerwiak osłonkowy / schwannoma
+nevoid basal cell carcinoma syndrome = zespół Gorlina / zespół nabłoniaków znamionowych
+transverse myelitis = poprzeczne zapalenie rdzenia kręgowego
+chondrosarcoma = chrzęstniakomięsak
+ranula = żabka / torbiel podjęzykowa
+in situ carcinoma = rak in situ / rak przedinwazyjny
+neurothekeoma = śluzak osłonek nerwów
+Proteus syndrome = zespół Proteusza
+angiofibroma = naczyniakowłókniak
+gonadoblastoma = gonadoblastoma
+pilomatrixoma = nabłoniak wapniejący / pilomatrixoma
+# --- choroby z Wikidata
+movement disorders = zaburzenia ruchowe
+kidney disease = choroba nerek / nefropatia
+neural tube defect = wada cewy nerwowej
+congenital heart disease = wrodzona wada serca
+mitochondrial disease = choroba mitochondrialna
+connective tissue disease = choroba tkanki łącznej
+refractive error = wada refrakcji / ametropia
+electrolyte imbalance = zaburzenia elektrolitowe
+neurodegeneration = neurodegeneracja
+myelodysplastic syndrome = zespół mielodysplastyczny
+fetal erythroblastosis = choroba hemolityczna płodu / choroba hemolityczna noworodka
+Stein-Leventhal syndrome = zespół policystycznych jajników / zespół wielotorbielowatych jajników
+callosity = modzel
+aphthous stomatitis = aftowe zapalenie jamy ustnej / afty
+granulomatosis with polyangiitis = ziarniniakowatość z zapaleniem naczyń / ziarniniak Wegenera
+speech sound disorder = zaburzenie artykulacji
+conduct disorder = zaburzenie zachowania
+burning mouth syndrome = zespół piekących ust / stomatodynia
+dental erosion = erozja zębów
+dental attrition = atrycja zębów / starcie zębów
+dental abrasion = abrazja zębów
+growth hormone deficiency = niedobór hormonu wzrostu
+inherited metabolic disorder = wrodzona choroba metaboliczna / wrodzona wada metabolizmu
+acute coronary syndrome = ostry zespół wieńcowy
+gastric outlet obstruction = niedrożność odźwiernika
+intestinal pseudo-obstruction = rzekoma niedrożność jelit
+latent autoimmune diabetes = cukrzyca LADA / utajona cukrzyca autoimmunologiczna
+breech presentation = położenie miednicowe / położenie pośladkowe
+prune belly syndrome = zespół suszonej śliwki
+glycogen storage disease = glikogenoza / choroba spichrzania glikogenu
+musculoskeletal disorder = zaburzenie mięśniowo-szkieletowe
+primary immunodeficiency disease = pierwotny niedobór odporności
+pulmonary valve stenosis = zwężenie zastawki pnia płucnego
+hip dysplasia = dysplazja stawu biodrowego
+rheumatism = reumatyzm
+congenital hypothyroidism = wrodzona niedoczynność tarczycy
+congenital insensitivity to pain = wrodzona niewrażliwość na ból / analgezja wrodzona
+transposition of great vessels = przełożenie wielkich pni tętniczych
+adrenal insufficiency = niewydolność nadnerczy / niedoczynność kory nadnerczy
+irritant dermatitis = kontaktowe zapalenie skóry z podrażnienia
+fibrous dysplasia of bone = dysplazja włóknista kości
+idiopathic pulmonary fibrosis = idiopatyczne włóknienie płuc
+scimitar syndrome = zespół szabli tureckiej
+hyper IgM syndrome = zespół hiper-IgM
+cerebellar cognitive affective syndrome = móżdżkowy zespół poznawczo-afektywny
+rumination disorder = zaburzenie ruminacyjne / zespół przeżuwania
+gingival recession = recesja dziąsła
+lysosomal storage disease = lizosomalna choroba spichrzeniowa
+hemolytic anemia = niedokrwistość hemolityczna / anemia hemolityczna
+Bloch-Sulzberger syndrome = zespół Blocha-Sulzbergera / nietrzymanie barwnika
+median arcuate ligament syndrome = zespół więzadła łukowatego pośrodkowego
+tracheal stenosis = zwężenie tchawicy
+lupus nephritis = toczniowe zapalenie nerek / nefropatia toczniowa
+hypertrophic cardiomyopathy = kardiomiopatia przerostowa
+diabetic ketoacidosis = cukrzycowa kwasica ketonowa
+disseminated intravascular coagulation = rozsiane wykrzepianie wewnątrznaczyniowe
+intestinal atresia = atrezja jelit / zarośnięcie jelit
+temporomandibular joint syndrome = zespół dysfunkcji stawu skroniowo-żuchwowego
+chronic thyroiditis = przewlekłe zapalenie tarczycy / choroba Hashimoto
+hereditary spastic paraplegia = dziedziczna paraplegia spastyczna
+pyruvate decarboxylase deficiency = niedobór dehydrogenazy pirogronianowej
+demyelinating disease = choroba demielinizacyjna
+dental fluorosis = fluoroza zębów
+imperforate anus = zarośnięcie odbytu / atrezja odbytu
+fissured tongue = język bruzdowaty / język mosznowy
+erythema multiforme = rumień wielopostaciowy
+chronic atrophic rhinitis = zanikowy nieżyt nosa
+pyloric stenosis = zwężenie odźwiernika
+atrioventricular septal defect = ubytek przegrody przedsionkowo-komorowej
+myeloproliferative disorders = choroby mieloproliferacyjne
+achalasia = achalazja przełyku
+lamellar ichthyosis = rybia łuska blaszkowata
+spermatic cord torsion = skręt powrózka nasiennego / skręt jądra
+patellofemoral pain syndrome = zespół bólowy rzepkowo-udowy / kolano biegacza
+hypopituitarism = niedoczynność przysadki
+Langerhans-cell histiocytosis = histiocytoza z komórek Langerhansa
+bronchopulmonary dysplasia = dysplazja oskrzelowo-płucna
+papilledema = obrzęk tarczy nerwu wzrokowego / tarcza zastoinowa
+toxic megacolon = toksyczne rozdęcie okrężnicy
+breast fibrocystic disease = włóknisto-torbielowata choroba piersi / mastopatia
+proctitis = zapalenie odbytnicy
+osteopetrosis = osteopetroza / marmurkowatość kości
+acanthosis nigricans = rogowacenie ciemne
+pseudoaneurysm = tętniak rzekomy
+laryngospasm = skurcz krtani
+chylothorax = chłonkotok / chylothorax
+omphalocele = przepuklina pępowinowa
+intertrigo = wyprzenie / odparzenie
+glycosuria = cukromocz
+genu varum = kolano szpotawe / szpotawość kolan
+steatorrhea = biegunka tłuszczowa / stolce tłuszczowe
+ectropion = odwinięcie powieki / ektropion
+entropion = podwinięcie powieki / entropion
+cerebral amyloid angiopathy = mózgowa angiopatia amyloidowa
+chorioamnionitis = zapalenie błon płodowych
+hallux rigidus = paluch sztywny
+hypochromic anemia = niedokrwistość niedobarwliwa
+uterine atony = atonia macicy / niedowład macicy
+polyarteritis nodosa = guzkowe zapalenie tętnic
+osteochondritis dissecans = oddzielająca martwica kostno-chrzęstna
+chondromalacia patellae = chondromalacja rzepki
+livedoid vasculitis = zapalenie naczyń siateczkowate
+pruritus vulvae = świąd sromu
+Takayasu's arteritis = zapalenie tętnic Takayasu / choroba Takayasu
+Rubinstein-Taybi syndrome = zespół Rubinsteina-Taybiego
+acrodermatitis = zapalenie skóry kończyn
+amelogenesis imperfecta = niedorozwój szkliwa
+dentinogenesis imperfecta = niedorozwój zębiny
+asphyxia neonatorum = zamartwica noworodka
+blepharophimosis = zwężenie szpary powiekowej
+bladder exstrophy = wynicowanie pęcherza moczowego
+cephalopelvic disproportion = niewspółmierność główkowo-miednicowa
+ciliopathy = ciliopatia
+cherubism = cherubizm
+angiodysplasia = angiodysplazja
+hydrocolpos = wodniak pochwy
+keratoacanthoma = rogowiak kolczystokomórkowy
+phakomatosis = fakomatoza
+pseudohypoparathyroidism = rzekoma niedoczynność przytarczyc
+pachyonychia congenita = wrodzone zgrubienie paznokci
+spondyloarthropathy = spondyloartropatia
+tauopathy = tauopatia
+teratospermia = teratozoospermia
+ureterocele = torbiel moczowodu / ureterocele
+neuronal ceroid lipofuscinosis = ceroidolipofuscynoza neuronalna
+peliosis hepatis = plamica wątrobowa / peliosis wątroby
+pouchitis = zapalenie zbiornika jelitowego
+scleredema = obrzęk stwardniały
+hypersalivation = ślinotok
+neuromyotonia = neuromiotonia / zespół Isaacsa
+essential thrombocytosis = nadpłytkowość samoistna
+periodic limb movement disorder = okresowe ruchy kończyn
+coloboma = rozszczep tęczówki / koloboma
+lentigo = plama soczewicowata / soczewica
+otitis externa = zapalenie ucha zewnętrznego
+exfoliation syndrome = zespół pseudoeksfoliacji / zespół eksfoliacji
+hereditary hemorrhagic telangiectasia = wrodzona naczyniakowatość krwotoczna / choroba Rendu-Oslera-Webera
+migraine-associated vertigo = migrena przedsionkowa
+focal nodular hyperplasia = ogniskowy rozrost guzkowy
+cicatricial pemphigoid = pemfigoid bliznowaciejący
+-thrombogavitis
+# --- objawy z Wikidata
+adverse drug reaction = niepożądane działanie leku
+bone fracture = złamanie kości
+gastrointestinal bleeding = krwawienie z przewodu pokarmowego
+menstrual disorder = zaburzenie miesiączkowania
+lower urinary tract symptoms = objawy z dolnych dróg moczowych
+arsenic poisoning = zatrucie arsenem
+stress incontinence = wysiłkowe nietrzymanie moczu
+liver cirrhosis = marskość wątroby
+pigmentation disorder = zaburzenie pigmentacji
+heart arrhythmia = zaburzenia rytmu serca / arytmia
+pelvic organ prolapse = wypadanie narządów miednicy
+spinal disc herniation = przepuklina krążka międzykręgowego / dyskopatia
+benign paroxysmal positional vertigo = łagodne położeniowe zawroty głowy
+barotrauma = uraz ciśnieniowy / barotrauma
+encopresis = nietrzymanie kału / zanieczyszczanie się kałem
+lower back pain = ból krzyża / lumbago
+kidney stone disease = kamica nerkowa
+radiation syndrome = choroba popromienna
+noise-induced hearing loss = utrata słuchu wywołana hałasem
+respiratory sound = szmer oddechowy
+binge drinking = upijanie się / picie na umór
+compassion fatigue = zmęczenie współczuciem
+drug eruption = osutka polekowa
+repetitive strain injury = zespół przeciążenia / uraz z przeciążenia
+Philadelphia chromosome = chromosom Philadelphia
+systemic inflammatory response syndrome = zespół ogólnoustrojowej reakcji zapalnej
+fat necrosis = martwica tkanki tłuszczowej
+cerebral infarction = zawał mózgu / udar niedokrwienny mózgu
+chronic traumatic encephalopathy = przewlekła encefalopatia pourazowa / encefalopatia bokserska
+anal fistula = przetoka odbytu / przetoka okołoodbytnicza
+neonatal jaundice = żółtaczka noworodków
+intracranial hemorrhage = krwotok śródczaszkowy / krwawienie śródczaszkowe
+chromosome abnormality = aberracja chromosomowa
+chromosomal translocation = translokacja chromosomowa
+facies = wyraz twarzy (typowy dla choroby)
+epidural cranial hematoma = krwiak nadtwardówkowy
+dyskinesia = dyskineza
+hypotonia = hipotonia / obniżone napięcie mięśniowe
+Wernicke encephalopathy = encefalopatia Wernickego
+wound dehiscence = rozejście się rany
+retroperitoneal fibrosis = zwłóknienie zaotrzewnowe
+vocal cord paresis = niedowład fałdów głosowych
+eosinophilic granuloma = ziarniniak kwasochłonny
+diplopia = podwójne widzenie / diplopia
+diverticulum = uchyłek
+vasovagal response = reakcja wazowagalna
+tardive dyskinesia = późna dyskineza
+arthralgia = ból stawu / artralgia
+myalgia = ból mięśni / mialgia
+scotoma = mroczek
+hypoventilation = hipowentylacja
+lacunar stroke = udar lakunarny / udar zatokowy
+ototoxicity = ototoksyczność
+hematemesis = krwawe wymioty / wymioty krwią
+torsades de pointes = częstoskurcz typu torsade de pointes
+pseudobulbar palsy = porażenie rzekomoopuszkowe
+amaurosis fugax = przemijająca ślepota / zaniewidzenie jednooczne
+channelopathy = kanałopatia
+coup contrecoup injury = uraz typu contre-coup
+decerebration = odmóżdżenie
+iatrogenesis = jatrogenia
+livedo reticularis = sinica siatkowata
+metrorrhagia = krwawienie międzymiesiączkowe
+polyphagia = nadmierne łaknienie / polifagia
+tachypnea = przyspieszony oddech / tachypnoe
+postpericardiotomy syndrome = zespół po perikardiotomii
+progressive nonfluent aphasia = postępująca afazja bez płynności mowy
+propofol infusion syndrome = zespół popropofolowy
+lead poisoning = ołowica / zatrucie ołowiem
+anticipation = antycypacja (genetyczna)
+-sweating sickness
+-space motion sickness
+# --- psychiatria z Wikidata
+mood disorder = zaburzenie nastroju / zaburzenie afektywne
+role-playing = odgrywanie ról
+combat disorder = nerwica okopowa / nerwica frontowa
+food addiction = uzależnienie od jedzenia
+conversion disorder = zaburzenie konwersyjne
+animal-assisted therapy = zooterapia
+adjustment disorder = zaburzenie adaptacyjne
+separation anxiety disorder = lęk separacyjny
+binge eating disorder = zaburzenie z napadami objadania się
+compulsive hoarding = patologiczne zbieractwo / syllogomania
+dissociative disorder = zaburzenie dysocjacyjne
+bulimia nervosa = bulimia / żarłoczność psychiczna
+neurofeedback = neurofeedback / biofeedback EEG
+factitious disorder = zaburzenie pozorowane
+paraphilia = parafilia
+pyromania = piromania
+excoriation disorder = dermatillomania / patologiczne skubanie skóry
+delusional parasitosis = obłęd pasożytniczy
+globus pharyngis = gałka histeryczna / uczucie kuli w gardle
+acute stress reaction = ostra reakcja na stres
+# --- badania i zabiegi z Wikidata
+hematopoietic stem cell transplantation = przeszczepienie krwiotwórczych komórek macierzystych
+natural family planning = naturalne planowanie rodziny
+cell culture = hodowla komórkowa
+human height = wzrost człowieka
+off-label use = stosowanie leku poza wskazaniami rejestracyjnymi
+foster care = piecza zastępcza / rodzina zastępcza
+tattoo = tatuaż
+nerve block = blokada nerwu
+lung volumes = objętości płuc
+waist-hip ratio = wskaźnik talia-biodra
+spinal fusion = spondylodeza / usztywnienie kręgosłupa
+electric pulp test = elektryczne badanie miazgi
+bone marrow examination = badanie szpiku kostnego
+gluten-free diet = dieta bezglutenowa
+tilt table test = test pochyleniowy
+lower gastrointestinal series = wlew kontrastowy jelita grubego
+visual analogue scale = wizualna skala analogowa
+phase contrast microscopy = mikroskopia kontrastowo-fazowa
+abdominal reflex = odruch brzuszny
+near-infrared spectroscopy = spektroskopia w bliskiej podczerwieni
+continuous positive airway pressure = stałe dodatnie ciśnienie w drogach oddechowych
+total body irradiation = napromienianie całego ciała
+neck dissection = operacja węzłowa szyi / limfadenektomia szyjna
+facelift = lifting twarzy
+caloric reflex test = próba kaloryczna
+dental prosthesis = proteza zębowa / proteza stomatologiczna
+radical mastectomy = mastektomia radykalna
+corneal collagen cross-linking = sieciowanie kolagenu rogówki
+capsule endoscopy = endoskopia kapsułkowa
+vaginal birth after cesarean = poród drogami natury po cięciu cesarskim
+cardiopulmonary bypass = krążenie pozaustrojowe
+gynecological surgery = chirurgia ginekologiczna
+percutaneous coronary intervention = przezskórna interwencja wieńcowa
+noninvasive prenatal testing = nieinwazyjne badania prenatalne
+sterilization procedure = ubezpłodnienie / sterylizacja
+digital subtraction angiography = cyfrowa angiografia subtrakcyjna
+urinary catheterization = cewnikowanie pęcherza moczowego
+radiofrequency ablation = ablacja prądem o częstotliwości radiowej
+intramuscular injection = zastrzyk domięśniowy / iniekcja domięśniowa
+extracorporeal membrane oxygenation = pozaustrojowe utlenowanie krwi / pozaustrojowe natlenianie krwi
+oophorectomy = usunięcie jajnika / owariektomia
+orchiectomy = usunięcie jądra / orchidektomia
+dermabrasion = dermabrazja
+enucleation of the eyes = enukleacja / wyłuszczenie gałki ocznej
+dendrimer = dendrymer
+intracytoplasmic sperm injection = docytoplazmatyczne wstrzyknięcie plemnika
+rhizotomy = rizotomia
+radioimmunoassay = test radioimmunologiczny
+capnography = kapnografia
+chemoprophylaxis = chemioprofilaktyka
+laser capture microdissection = mikrodysekcja laserowa
+partial thromboplastin time = czas częściowej tromboplastyny
+immunophenotyping = immunofenotypowanie
+transillumination = diafanoskopia
+corneal pachymetry = pachymetria rogówki
+electrooculography = elektrookulografia
+intravenous infusion and defusion = wlew dożylny / infuzja dożylna
+lymphogram = limfogram
+pelvimetry = pomiar miednicy / pelwimetria
+photochemotherapy = fotochemioterapia
+ventouse = próżniociąg położniczy / próżniociąg
+cytoreductive surgery = operacja cytoredukcyjna / cytoredukcja
+veneer = licówka
+irrigation = irygacja / płukanie
+cupping therapy = stawianie baniek
+radiography = radiografia
+penis transplantation = przeszczepienie prącia
+DASH diet = dieta DASH
+-time-lapse
+-remote sensing
+-refrigeration
+-somatotype
+-spray drying
+-holography
+-plastination
+-traditional Tibetan medicine
+-diving reflex
+# --- leki z Wikidata
+platelet aggregation inhibitors = leki przeciwpłytkowe / inhibitory agregacji płytek
+histamine antagonist = antagonista histaminy / lek przeciwhistaminowy
+antihypertensive drug = lek hipotensyjny / lek przeciwnadciśnieniowy
+antitussive = lek przeciwkaszlowy
+molecular probes = sondy molekularne
+oral contraceptive = doustny środek antykoncepcyjny / tabletka antykoncepcyjna
+local anesthetic = środek miejscowo znieczulający
+moisturizer = środek nawilżający / krem nawilżający
+depressant = depresant / środek hamujący
+angiotensin II receptor antagonist = antagonista receptora angiotensyny II
+immunosuppressive drug = lek immunosupresyjny
+endocrine disruptor = związek endokrynnie czynny
+selective serotonin reuptake inhibitor = selektywny inhibitor zwrotnego wychwytu serotoniny
+reverse-transcriptase inhibitor = inhibitor odwrotnej transkryptazy
+nicotinic antagonist = antagonista receptorów nikotynowych
+monoamine oxidase inhibitor = inhibitor monoaminooksydazy
+aromatase inhibitors = inhibitory aromatazy
+anticholinergic = lek przeciwcholinergiczny / cholinolityk
+nootropic = lek nootropowy
+beta-lactamase inhibitors = inhibitory beta-laktamaz
+spermicide = środek plemnikobójczy / spermicyd
+integrase inhibitor = inhibitor integrazy
+carbonic anhydrase inhibitor = inhibitor anhydrazy węglanowej
+mineralocorticoid = mineralokortykoid / mineralokortykosteroid
+sympathomimetic drug = lek sympatykomimetyczny / sympatykomimetyk
+alkylating antineoplastic agent = lek alkilujący
+ganglionic blocker = lek blokujący zwoje / ganglioplegik
+siderophore = siderofor
+disease-modifying antirheumatic drug = lek modyfikujący przebieg choroby
+ionophore = jonofor
+neuroactive steroid = neurosteroid
+antithyroid agent = lek przeciwtarczycowy
+calcimimetic = kalcymimetyk
+parasympathomimetic drug = lek parasympatykomimetyczny / parasympatykomimetyk
+serpin = serpina
+tocolytic uterine relaxants = leki tokolityczne / tokolityki
+vitamin B = witamina B
+# --- fizjologia i genetyka z Wikidata
+adolescence = dorastanie / okres dojrzewania
+human hair color = kolor włosów
+gene-environment interaction = interakcja genów i środowiska
+cell population proliferation = proliferacja komórek
+transcription = transkrypcja
+adaptive immune system = odporność nabyta / odporność swoista
+innate immune response = odporność wrodzona / odporność nieswoista
+cell-mediated immunity = odporność komórkowa
+humoral immunity = odporność humoralna
+RNA modification = modyfikacja RNA
+origin of replication = miejsce inicjacji replikacji
+coronary circulation = krążenie wieńcowe
+pulmonary wedge pressure = ciśnienie zaklinowania
+chromosome segregation = segregacja chromosomów
+sexual arousal = pobudzenie seksualne
+cross-reactivity = reaktywność krzyżowa
+intracranial pressure = ciśnienie śródczaszkowe
+signal transduction = przekazywanie sygnału / transdukcja sygnału
+quantitative trait locus = locus cech ilościowych
+restriction fragment length polymorphism = polimorfizm długości fragmentów restrykcyjnych
+Wnt signaling pathway = szlak sygnałowy Wnt
+stop codon = kodon stop
+blood coagulation = krzepnięcie krwi
+sexual dimorphism = dymorfizm płciowy
+oncogene = onkogen
+endogenous retrovirus = retrowirus endogenny
+untranslated region = region nieulegający translacji
+embryogenesis = embriogeneza
+autoimmunity = autoimmunizacja / autoagresja
+microsatellite = sekwencja mikrosatelitarna / mikrosatelita
+major histocompatibility complex = główny układ zgodności tkankowej
+saccade = ruch sakkadowy / sakada
+penetrance = penetracja (genu)
+homeobox = homeoboks
+immunocompetence = immunokompetencja
+immunoglobulin allotypes = allotypy immunoglobulin
+overlapping gene = nakładający się gen
+entoptic phenomenon = zjawisko entoptyczne
+evoked potentials = potencjały wywołane
+piloerection = gęsia skórka / stroszenie włosów
+platelet formation = trombopoeza
+multiple drug resistance = oporność wielolekowa / wielooporność
+muscle tone = napięcie mięśniowe
+-gravitropism
+-plant senescence
+-vernalization
+-aestivation
+-tonic immobility
+-cercaria
+-plastome
+-autogamy
+-sympatry
+-taxis
+-metamorphosis
+-introgression
+-heterosis
+-hippo signaling
+advanced maternal age = późne macierzyństwo
+hazardous waste = odpady niebezpieczne
+# --- leki ze słownika
+copper = miedź
+nickel = nikiel
+carmine = karmin
+stevia = stewia
+phenacetin = fenacetyna
+silver nitrate = azotan srebra
+magnesium oxide = tlenek magnezu
+autoantibody = autoprzeciwciało
+gamma-aminobutyric acid = kwas gamma-aminomasłowy
+high-intensity interval training = trening interwałowy o wysokiej intensywności
+thiamine = tiamina
+pyridoxine = pirydoksyna
+nitric acid = kwas azotowy
+urethane = uretan / karbaminian etylu
+-naled
+-aldrin
+-europium
+-trinitrotoluene
+-carbon fiber
+-gasoline
+-potassium dichromate
+-ninhydrin
+-monocrotophos
+-aequorin
+-bentonite
+-molasses
+-CADASIL
+-LASIK
+-CRISPR

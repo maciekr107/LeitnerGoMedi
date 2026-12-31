@@ -1,0 +1,9 @@
+/* Tylko przeglądarka: części, których nie rysuje React Native. */
+:root { --ink: #0f2a3f; --accent: #0a5aa8; --line: #a9c8db; }
+@media (prefers-color-scheme: dark) { :root { --ink: #eaf3f9; --accent: #7cc4f2; --line: #2f5268; } }
+::selection { background: #0a5aa8; color: #fff; }
+input, textarea { caret-color: #0a5aa8; }
+:focus { outline: none; }
+:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+input:focus-visible, textarea:focus-visible { outline: none; }
+* { scrollbar-width: thin; scrollbar-color: var(--line) transparent; -webkit-tap-highlight-color: transparent; }
