@@ -19,6 +19,13 @@ Aplikacja uczy języka i nie zastępuje porady lekarskiej. To osobna aplikacja n
   <img src="docs/zrzuty/ekspert.jpg" width="200" alt="Poziom ekspercki podzielony na dziedziny">
 </p>
 
+Widżety na ekranie głównym Androida:
+
+<p>
+  <img src="docs/zrzuty/widzet-fiszka.png" height="240" alt="Widżet z fiszką „śledziona”, kreskami na litery i literami do ułożenia">
+  <img src="docs/zrzuty/widzet-pudelko.png" height="240" alt="Widżet z pudełkiem, napisem „Czeka 37 fiszek” i przyciskiem „Zrób teraz”">
+</p>
+
 ## Jak to działa
 
 | Przegródka | 1 | 2 | 3 | 4 | 5 |
