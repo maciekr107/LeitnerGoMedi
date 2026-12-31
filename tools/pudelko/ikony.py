@@ -6,10 +6,10 @@ from PIL import Image, ImageDraw, ImageFilter
 
 ROOT = Path(__file__).resolve().parents[2]
 BOX, OUT = ROOT / "assets/box", ROOT / "assets/images"
-TEAL = ((38, 166, 154), (11, 102, 106))  # jaśniej u góry, ciemniej u dołu; inne niż w LeitnerGO
-# Zielony krzyż, jak na aptece. Czerwony na białym jest zastrzeżony dla Czerwonego Krzyża.
-CROSS = ((26, 158, 104), (12, 122, 82))
-CARD = (212, 430, 1062, 1156)  # fiszka z krzyżem na rysunku pudełka; dół stoi za przednią ścianką
+MINT = ((214, 234, 228), (150, 196, 184))  # jaśniej u góry, ciemniej u dołu; inne niż w LeitnerGO
+# Mały, stonowany krzyż, jak na aptece. Czerwony na białym jest zastrzeżony dla Czerwonego Krzyża.
+CROSS = ((96, 164, 143), (76, 143, 124))
+CARD = (212, 560, 1062, 1156)  # fiszka z krzyżem na rysunku pudełka; dół stoi za przednią ścianką
 # Lewy górny róg pasa na rysunku; te same liczby daje bandRect() z src/lib/box.ts.
 W, L, T, HB, BODY, TABTOP, THICK, H, D = 1000, 1900, 40, 240, 372, 462, 12, 3860, 5400
 
@@ -56,15 +56,15 @@ def with_card(img: Image.Image) -> Image.Image:
     img.paste(gradient(img.size, ((255, 255, 255), (236, 243, 244))), (0, 0), shape)
     cross = Image.new("L", img.size)
     draw = ImageDraw.Draw(cross)
-    cx, cy, arm, half = (x0 + x1) // 2, (y0 + y1) // 2, 290, 100
-    draw.rounded_rectangle((cx - arm, cy - half, cx + arm, cy + half), 34, fill=255)
-    draw.rounded_rectangle((cx - half, cy - arm, cx + half, cy + arm), 34, fill=255)
+    cx, cy, arm, half = (x0 + x1) // 2, (y0 + y1) // 2, 170, 40
+    draw.rounded_rectangle((cx - arm, cy - half, cx + arm, cy + half), 20, fill=255)
+    draw.rounded_rectangle((cx - half, cy - arm, cx + half, cy + arm), 20, fill=255)
     img.paste(gradient(img.size, CROSS), (0, 0), cross.filter(ImageFilter.GaussianBlur(1)))
     return img
 
 
 def background(size: int) -> Image.Image:
-    return gradient((size, size), TEAL)
+    return gradient((size, size), MINT)
 
 
 def put(canvas: Image.Image, art: Image.Image, height: float) -> Image.Image:

@@ -22,4 +22,4 @@
 20. **Pisownia terminów.** Baza trzyma pisownię amerykańską, a brytyjska (anaemia, oedema, tumour) jest zaliczana także wewnątrz wyrażeń. Łącznik, spacja i apostrof nie decydują o wyniku.
 21. **Statystyka** pokazuje, jaka część głównej drogi jest utrwalona. Udział w zwykłym tekście, liczony w LeitnerGO, dla terminów medycznych nic nie znaczy.
 22. **Osobna aplikacja.** Własny identyfikator, schemat adresów, plik bazy i format kopii, więc obie mogą być na jednym telefonie i nie pomylą postępu.
-23. **Ikona:** pudełko na morskim tle, z wysuniętą fiszką i zielonym krzyżem, żeby na telefonie nie mylić jej z LeitnerGO. Krzyż nie jest czerwony, bo czerwony na białym tle jest prawnie zastrzeżony.
+23. **Ikona:** pudełko na jasnym miętowym tle, z wysuniętą fiszką i małym, stonowanym krzyżem, żeby na telefonie nie mylić jej z LeitnerGO. Krzyż nie jest czerwony, bo czerwony na białym tle jest prawnie zastrzeżony.

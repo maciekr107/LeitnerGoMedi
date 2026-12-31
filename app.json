@@ -12,7 +12,7 @@
       "package": "com.maciekr107.leitnergomedi",
       "versionCode": 2,
       "adaptiveIcon": {
-        "backgroundColor": "#13807F",
+        "backgroundColor": "#B6D7CE",
         "foregroundImage": "./assets/images/android-icon-foreground.png"
       }
     },
