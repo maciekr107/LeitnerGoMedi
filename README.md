@@ -12,6 +12,13 @@ Nauka angielskiego słownictwa medycznego metodą Leitnera, na Androida, iOS i d
 
 Aplikacja uczy języka i nie zastępuje porady lekarskiej. To osobna aplikacja na bazie [LeitnerGO](https://github.com/maciekr107/LeitnerGO).
 
+<p>
+  <img src="docs/zrzuty/pudelko.jpg" width="200" alt="Pudełko z pięcioma przegródkami i 37 fiszkami na dziś">
+  <img src="docs/zrzuty/nauka.jpg" width="200" alt="Fiszka „zawał serca” z dobrą odpowiedzią „heart attack”">
+  <img src="docs/zrzuty/pakiety.jpg" width="200" alt="Pięć pakietów, od podstaw do badań i leczenia">
+  <img src="docs/zrzuty/ekspert.jpg" width="200" alt="Poziom ekspercki podzielony na dziedziny">
+</p>
+
 ## Jak to działa
 
 | Przegródka | 1 | 2 | 3 | 4 | 5 |
