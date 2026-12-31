@@ -28,4 +28,4 @@ Expo SDK 58, React Native, TypeScript. Zasady Expo dla agentów: `AGENTS.md`. Me
 
 ## Publikacja
 
-Na razie tylko lokalne repo, bez GitHuba. Commity z adresem noreply GitHuba (ustawiony w lokalnym `git config`). Nowa wersja: podnieś `version` i `android.versionCode` w `app.json`, potem `tools/apk.ps1`. Przed pierwszą publikacją `/security-review` i audyt zależności.
+Prywatne repo: https://github.com/maciekr107/LeitnerGoMedi. Commity z adresem noreply GitHuba (ustawiony w lokalnym `git config`). Nowa wersja: podnieś `version` i `android.versionCode` w `app.json`, potem `tools/apk.ps1`. Przed upublicznieniem repo albo wydaniem w sklepie `/security-review` i audyt zależności.
