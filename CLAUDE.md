@@ -28,4 +28,4 @@ Expo SDK 58, React Native, TypeScript. Zasady Expo dla agentów: `AGENTS.md`. Me
 
 ## Publikacja
 
-Prywatne repo: https://github.com/maciekr107/LeitnerGoMedi. Commity z adresem noreply GitHuba (ustawiony w lokalnym `git config`). Nowa wersja: podnieś `version` i `android.versionCode` w `app.json`, potem `tools/apk.ps1`. Przed upublicznieniem repo albo wydaniem w sklepie `/security-review` i audyt zależności.
+Publiczne repo: https://github.com/maciekr107/LeitnerGoMedi. Commity z adresem noreply GitHuba (ustawiony w lokalnym `git config`). Nowa wersja: podnieś `version` i `android.versionCode` w `app.json`, `tools/apk.ps1`, potem `gh release create vX.Y.Z dist/LeitnerGoMedi.apk`. Nazwa pliku musi zostać `LeitnerGoMedi.apk`, bo prowadzi do niej stały link w README. Przed wydaniem w sklepie `/security-review` i audyt zależności.

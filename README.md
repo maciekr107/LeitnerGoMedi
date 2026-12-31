@@ -1,5 +1,11 @@
 # LeitnerGoMedi
 
+<img src="assets/images/favicon.png" width="64" alt="">
+
+## [⬇ Pobierz na Androida (APK)](https://github.com/maciekr107/LeitnerGoMedi/releases/latest/download/LeitnerGoMedi.apk)
+
+Otwórz tę stronę na telefonie i stuknij link powyżej. Potem otwórz pobrany plik i zezwól na instalację. Potrzebny jest telefon z 64-bitowym Androidem. Plik ma podpis testowy, więc Play Protect może ostrzec o nieznanej aplikacji. Nową wersję instaluje się na starą, postęp zostaje. [Wszystkie wersje](https://github.com/maciekr107/LeitnerGoMedi/releases)
+
 Nauka angielskiego słownictwa medycznego metodą Leitnera, na Androida, iOS i do podglądu w przeglądarce. Pięć pakietów od podstaw do języka, którym mówią lekarze (ponad 2200 haseł), i poziom ekspercki z ponad 3000 terminów w 10 dziedzinach.
 
 *English: a Leitner-box flashcard app that teaches Polish speakers English medical vocabulary. Built with Expo and React Native.*
