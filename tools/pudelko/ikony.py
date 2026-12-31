@@ -6,7 +6,10 @@ from PIL import Image, ImageDraw, ImageFilter
 
 ROOT = Path(__file__).resolve().parents[2]
 BOX, OUT = ROOT / "assets/box", ROOT / "assets/images"
-SKY = ((222, 240, 250), (160, 208, 236))  # jaśniej u góry, ciemniej u dołu
+TEAL = ((38, 166, 154), (11, 102, 106))  # jaśniej u góry, ciemniej u dołu; inne niż w LeitnerGO
+# Zielony krzyż, jak na aptece. Czerwony na białym jest zastrzeżony dla Czerwonego Krzyża.
+CROSS = ((26, 158, 104), (12, 122, 82))
+CARD = (212, 430, 1062, 1156)  # fiszka z krzyżem na rysunku pudełka; dół stoi za przednią ścianką
 # Lewy górny róg pasa na rysunku; te same liczby daje bandRect() z src/lib/box.ts.
 W, L, T, HB, BODY, TABTOP, THICK, H, D = 1000, 1900, 40, 240, 372, 462, 12, 3860, 5400
 
@@ -31,12 +34,37 @@ def box(levels=(20, 16, 13, 10, 6)) -> Image.Image:
     return img
 
 
+def gradient(size: tuple[int, int], colors) -> Image.Image:
+    line = Image.new("RGB", (1, size[1]))
+    for y in range(size[1]):
+        t = y / size[1]
+        line.putpixel((0, y), tuple(round(a + (b - a) * t) for a, b in zip(*colors)))
+    return line.resize(size).convert("RGBA")
+
+
+def with_card(img: Image.Image) -> Image.Image:
+    """Dokłada z przodu wysuniętą fiszkę z krzyżem: znak czytelny także w małej ikonie."""
+    x0, y0, x1, y1 = CARD
+    shape = Image.new("L", img.size)
+    draw = ImageDraw.Draw(shape)
+    draw.rounded_rectangle((x0, y0, x1, y1 + 60), 34, fill=255)
+    draw.rectangle((0, y1, img.width, img.height), fill=0)
+    shadow = Image.new("RGBA", img.size, (20, 40, 50, 0))
+    shadow.putalpha(shape.filter(ImageFilter.GaussianBlur(20)).point(lambda a: a * 0.45))
+    ImageDraw.Draw(shadow).rectangle((0, y1, img.width, img.height), fill=(0, 0, 0, 0))
+    img.alpha_composite(shadow)
+    img.paste(gradient(img.size, ((255, 255, 255), (236, 243, 244))), (0, 0), shape)
+    cross = Image.new("L", img.size)
+    draw = ImageDraw.Draw(cross)
+    cx, cy, arm, half = (x0 + x1) // 2, (y0 + y1) // 2, 290, 100
+    draw.rounded_rectangle((cx - arm, cy - half, cx + arm, cy + half), 34, fill=255)
+    draw.rounded_rectangle((cx - half, cy - arm, cx + half, cy + arm), 34, fill=255)
+    img.paste(gradient(img.size, CROSS), (0, 0), cross.filter(ImageFilter.GaussianBlur(1)))
+    return img
+
+
 def background(size: int) -> Image.Image:
-    line = Image.new("RGB", (1, size))
-    for y in range(size):
-        t = y / size
-        line.putpixel((0, y), tuple(round(a + (b - a) * t) for a, b in zip(*SKY)))
-    return line.resize((size, size)).convert("RGBA")
+    return gradient((size, size), TEAL)
 
 
 def put(canvas: Image.Image, art: Image.Image, height: float) -> Image.Image:
@@ -51,7 +79,7 @@ def put(canvas: Image.Image, art: Image.Image, height: float) -> Image.Image:
 
 
 def main() -> None:
-    art = box()
+    art = with_card(box())
     OUT.mkdir(parents=True, exist_ok=True)
     put(background(1024), art, 0.80).convert("RGB").save(OUT / "icon.png")
     # Android przycina ikonę do koła albo kropli: bezpieczny jest środek, około 60%.

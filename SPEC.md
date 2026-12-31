@@ -70,7 +70,6 @@ Bez konta dane są tylko na urządzeniu. Z kontem na serwer trafia adres e-mail 
 ## Otwarte
 
 - Przegląd tłumaczeń poziomu eksperckiego przez kogoś z wykształceniem medycznym. Pakiety 1–5 też warto pokazać lekarzowi albo tłumaczowi.
-- Własna ikona: na razie jest ta sama co w LeitnerGO, więc na telefonie obie aplikacje różni tylko nazwa.
 - Budowa i sprawdzenie APK (widżety działają tylko tam).
 - Sprawdzenie na prawdziwym telefonie: klawiatura, pasek kart, dźwięk, płynność lotu fiszki.
 - Przypomnienia na prawdziwym telefonie: zgoda, godziny, cisza po skończonej nauce.
